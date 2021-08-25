@@ -1,0 +1,5 @@
+Welcome to the MKL wiki!
+
+Please check out the 2 main pages here:
+-- MKL
+-- Statemachine
