@@ -49,7 +49,8 @@ The display control is also to show the actual, last and hghest spent time of ea
 ## Power saving:
 the power supply for the motor is only switched on when needed. A relais controls it and powers up before entering mode 3,5 or 6. It is then switched off in mode 2 or 4, honestly it will spent 99.999% of the time in this mode, so we save lots of energy. The arduino itself is always on -no power saving mode so far (maybe later).
 
-## Solenoid: A 12 V solenoid is the „finger“ to switch on the vacuum robot. When the Fire Button has been used it pushes for one second after the door is opened. In mode4 you may also repeat this by the red button press. Its just for the lazy ones tat don‘t want to bend the knee for a robot!
+## Solenoid: 
+A 12 V solenoid is the „finger“ to switch on the vacuum robot. When the Fire Button has been used it pushes for one second after the door is opened. In mode4 you may also repeat this by the red button press. Its just for the lazy ones tat don‘t want to bend the knee for a robot!
 
 
 
