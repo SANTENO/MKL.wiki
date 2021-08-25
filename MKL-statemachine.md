@@ -13,8 +13,8 @@ A more detailed description is in the following table.
 |3|Opening|Door opens with 100 steps each interval to measure the weight on the door. |4|Steps reached MAXSTEP limit|||Button down is pressed|6|"None| only mode 6 activated"
 |||Weight limit is reached – on opening it should be stopped as long as the limit is over this threshold. |7|MAXPWR is reached 
 |4|Open|Both robots are in parking position – countdown to 0 to then close the door in automatic mode |5|Manual mode is off (either by RED button switch or a robot is gone (ROBIGONE = HIGH)
-||Button down is pressed for 1/3s|5|
-||Vacuum robot start by solenoid|4|Setfire is HIGH
+|||Button down is pressed for 1/3s|5|
+|||Vacuum robot start by solenoid|4|Setfire is HIGH
 |5|closing|Door closes with 100 steps each interval to measure the weight on the door. 6000 steps = 60 measurements.|2|BOTH conditions trigger: - steps reached 0 - Homing switch reached.
 ||closing|Weight limit is reached|8|
 ||closing|Button up is pressed|6|"None| only mode 6."
